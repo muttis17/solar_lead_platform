@@ -31,8 +31,8 @@ Inside the `scripts/` directory:
 ## 🔐 System Credentials Reference
 
 ### 👑 Owner / Admin Accounts (Full Authority)
-* **Admin 1**: `AR7K9X2` | Ranjit Singh Judge | Password: `Ranj@@1985`
-* **Admin 2**: `AH4M1B8` | Harjinder Singh Judge | Password: `Harj@@1985`
+* **Admin 1**: `AR7K9X2` | . | Password: `000@@1985`
+* **Admin 2**: `AH4M1B8` | . | Password: `000@@1985`
 
 ### 👷 Worker Accounts (Restricted to Assigned Leads)
 * Usernames: `WR2P5T9`, `WA8F3N6`, `WB1V7Q4`, `WC9L2J5`, `WD6H8M3`, `WE3K4R1`, `WF5B9X7`, `WG2T6P4`
